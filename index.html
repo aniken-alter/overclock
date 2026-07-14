@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Overclock | Future-Ready PC Components</title>
+  <meta name="description" content="Overclock is a minimalistic futuristic PC components website for modern builders, gamers, and creators." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-wrap">
+      <a class="logo" href="index.html">Overclock</a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="siteNav">
+        ☰
+      </button>
+
+      <nav class="site-nav" id="siteNav">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About / Products</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" id="greeting">Welcome</p>
+          <h1>Minimal hardware. Maximum performance.</h1>
+          <p class="lead">
+            Overclock is a sleek PC components website built for modern builders.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="about.html">Explore Products</a>
+            <a class="btn btn-secondary" href="contact.html">Contact Us</a>
+          </div>
+        </div>
+
+        <div class="hero-panel">
+          <div class="panel-glow"></div>
+          <div class="hero-card">
+            <p class="panel-label">System Status</p>
+            <h2>Ready to Build</h2>
+            <p>
+              Start building your dream PC right now.
+            </p>
+            <p class="muted" id="currentDate"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Highlights</p>
+          <h2>Website Information</h2>
+        </div>
+
+        <div class="card-grid">
+          <article class="card">
+            <span class="card-icon">01</span>
+            <h3>Minimal Interface</h3>
+            <p>Simple layouts, sharp typography, and a clean dark palette.</p>
+          </article>
+          <article class="card">
+            <span class="card-icon">02</span>
+            <h3>Responsive Layout</h3>
+            <p>Looks polished on desktop, tablet, and mobile devices.</p>
+          </article>
+          <article class="card">
+            <span class="card-icon">03</span>
+            <h3>Interactive Experience</h3>
+            <p>Includes menu toggle, live greeting, and form validation.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p>&copy; 2026 Overclock.</p>
+      <p>Dream it. Build It.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
